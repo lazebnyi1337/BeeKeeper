@@ -1,0 +1,14 @@
+{
+  "name": "Дневник пасечника",
+  "short_name": "Пасека",
+  "description": "Осмотры ульев, вес, финансы и задачи пасеки",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f1e6",
+  "theme_color": "#c98a1b",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
